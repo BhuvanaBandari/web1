@@ -1,0 +1,22 @@
+.dropdown button{
+    background-color: aquamarine;
+    text-decoration: dotted;
+    padding: 5px 10px;
+    cursor:pointer;
+}
+.dropdown a{
+    display: block;
+    background-color: bisque;
+    padding: 5px 10px;
+}
+.dropdown .content{
+    display: none;
+    position: absolute;
+    background-color: beige;
+    min-width: 100px;
+    box-shadow: 2px 2px 5px;
+}
+.dropdown:hover .content{
+    display: inline;
+    background-color: bisque;
+}

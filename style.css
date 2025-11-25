@@ -1,0 +1,58 @@
+body{
+    background-image: url("capture.jpeg");
+    background-size: cover;
+    font-style: normal;
+}
+body{
+    font-size:30px;
+    margin: 10px;
+}
+a:hover{
+    color:beige;
+    font-size: larger;
+}
+p:hover{
+    color:blanchedalmond;
+    font-display: auto;
+
+}
+.navbar ul{
+    list-style-type: none;
+    background-color: antiquewhite;
+    padding: 0px;
+    margin: auto;
+}
+.navbar a{
+    text-decoration: none;
+    background-color: rgb(199, 191, 191);
+    padding: 15px;
+    display: block;
+    text-align: center;
+}
+.navbar a:hover{
+    background-color: rgb(182, 160, 132);
+}
+.navbar li{
+    float: left;
+    box-shadow: 5px 7px;
+    background-color: beige;
+}
+.pre{
+    box-shadow: 4px 2px;
+}
+.footer {
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    font-size: 20px;
+    backdrop-filter: blur(4px);
+}
+.footer p {
+    margin: 0;
+}
+

@@ -1,0 +1,19 @@
+pre{
+    font-size: 20px;
+    font-style: italic;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+body{
+    background-image: url("back2.webp");
+    background-size: 1050px;
+}
+h3{
+    font-style: oblique;
+}
+h2{
+    background-size: 50px;
+    background-color: rgb(101, 88, 158);
+}
+
+
+
